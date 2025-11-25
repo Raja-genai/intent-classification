@@ -1,0 +1,11 @@
+text,intent
+"I can't make a payment",payment_issue
+"Payment failed but money deducted",payment_issue
+"My account is locked",account_issue
+"I forgot my password",account_issue
+"How do I request a refund?",refund
+"I want to dispute a transaction",dispute
+"Where is my transaction ID?",transaction_query
+"How to change my email?",account_update
+"App crashed during checkout",technical_issue
+"Unable to add card",payment_issue
